@@ -1,1 +1,0 @@
-[Multiplied By One Org](https://multipliedbyone.org/)
